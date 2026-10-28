@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Enliani 👋
 
-<!--
-**enliani01/enliani01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring technology, open source, and creative ideas.
 
-Here are some ideas to get you started:
+This is my space to learn, build, and share projects
+that grow over time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Open Source
+
+Interested in clean, useful, and sustainable software.
+
+Future collaborations with [@Asyraf2003](https://github.com/Asyraf2003).
+
+---
+
+*Learning, building, and growing.*
