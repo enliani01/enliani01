@@ -1,4 +1,4 @@
-# Hi, I'm Enliani 👋
+# Hi, I'm Enliani <img src="./img/Hi.gif" width="32px" alt="Hi">
 
 Exploring technology, open source, and creative ideas.
 
